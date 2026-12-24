@@ -127,6 +127,7 @@
     <p id="noText" aria-live="polite"></p>
   </section>
 
+  
   <!-- 8. Ending -->
   <section class="page" id="ending">
     <div class="big-heart">💖</div>
@@ -138,6 +139,15 @@
   <button id="music" title="Music">🎵</button>
   <audio id="song" src="music.mp3" loop></audio>
 
-  <script src="script.js?v=4"></script>
+  <script src="script.js?v=6"></script>
+<script>
+  let songStarted = false;
+  document.addEventListener("click", () => {
+    if (songStarted) return;
+    const song = document.getElementById("song");
+    song.play().then(() => (songStarted = true)).catch(() => {});
+  });
+</script>
 </body>
+</html>
 </html>
