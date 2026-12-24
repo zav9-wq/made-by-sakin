@@ -332,3 +332,7 @@ show(0);
 // prothom tap e halka kore gaan shuru
 song.volume = 0.2;
 document.addEventListener("click", () => song.play().catch(() => {}), { once: true });
+// gaan starts on the first button tap
+$(".page .next").addEventListener("click", () => {
+  $("#song").play().catch(() => {});
+});
