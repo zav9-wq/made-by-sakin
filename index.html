@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday ❤️</title>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Kalam:wght@400&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="bg-hearts"></div>
+
+  <!-- 1. Welcome -->
+  <section class="page active">
+    <div class="row">
+      <div class="glass">
+        <h1 id="typing"></h1>
+        <p id="welcomeText"></p>
+        <button class="btn next">Amader Smriti ✨</button>
+      </div>
+      <div class="hero photo">
+        <img src="images/hero.jpg" alt="Amader chobi">
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Memories -->
+  <section class="page">
+    <div class="row">
+      <div class="gallery" id="gallery"></div>
+      <div class="glass side">
+        <h2>Amader <br>Smriti</h2>
+        <p>Ei chobi gula dekhlei ami eka eka hashi. Amar jibone ashar jonno thank you.</p>
+        <p class="counter" id="counter"></p>
+        <button class="btn next">Moner Kotha 💌</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Love note -->
+  <section class="page">
+    <div class="row">
+      <div class="letter" id="letter"></div>
+      <div class="glass side narrow">
+        <h2>Ekta <br>Chithi</h2>
+        <p>Mon theke lekha, shudhu tomar jonno.</p>
+        <button class="btn next">Ekta Khela 🎮</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Card game -->
+  <section class="page">
+    <div class="glass center">
+      <h2>Tumi Keno Special 🎂</h2>
+      <p>Ek ekta card e tap kore dekho.</p>
+    </div>
+    <div class="cards" id="cards"></div>
+    <button class="btn next">Next ✨</button>
+  </section>
+
+  <!-- 5. Cake -->
+  <section class="page">
+    <h2 id="cakeTitle">Make a wish 🕯️</h2>
+    <p id="cakeHint">Close your eyes, make a wish, then tap each candle to blow it out.</p>
+    <div class="cake">
+      <div id="candles"></div>
+      <div class="layer top"></div>
+      <div class="layer bottom"></div>
+    </div>
+    <button class="btn next" id="cakeNext" hidden>Next ✨</button>
+  </section>
+
+  <!-- 6. Open when -->
+  <section class="page">
+    <h2>Open When... 💌</h2>
+    <p>Little letters for whenever you need me.</p>
+    <div class="envelopes" id="envelopes"></div>
+    <div class="glass center" id="note" hidden></div>
+    <button class="btn next">Akash Dekho ✨</button>
+  </section>
+
+  <!-- Star sky -->
+  <section class="page sky">
+    <h2>Amader Akash ✨</h2>
+    <p>Ek ekta tara te tap koro.</p>
+    <div class="stars" id="stars">
+      <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polygon id="heartLine" pathLength="100"/></svg>
+    </div>
+    <p id="starText" aria-live="polite"></p>
+    <button class="btn next" id="skyNext" hidden>Ar ekta surprise 🎁</button>
+  </section>
+
+  <!-- 7. Gift -->
+  <section class="page">
+    <button class="gift next">
+      <span>🎁</span>
+      <strong>Tap to Open!</strong>
+    </button>
+  </section>
+
+  <!-- 8. Ending -->
+  <section class="page">
+    <div class="big-heart">💖</div>
+    <h2>I Love You!</h2>
+    <p id="finalText"></p>
+    <button class="btn" id="restart">The End?</button>
+  </section>
+
+  <button id="music" title="Music">🎵</button>
+  <audio id="song" src="music.mp3" loop></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
