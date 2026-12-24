@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Happy Birthday ❤️</title>
   <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Kalam:wght@400&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
   <div id="bg-hearts"></div>
@@ -44,7 +44,7 @@
       <div class="glass side narrow">
         <h2>Ekta <br>Chithi</h2>
         <p>Mon theke lekha, shudhu tomar jonno.</p>
-        <button class="btn next">Ekta Khela 🎮</button>
+        <button class="btn next">Ekta Game🎮</button>
       </div>
     </div>
   </section>
@@ -77,7 +77,15 @@
     <p>Little letters for whenever you need me.</p>
     <div class="envelopes" id="envelopes"></div>
     <div class="glass center" id="note" hidden></div>
-    <button class="btn next">Akash Dekho ✨</button>
+    <button class="btn next">Coupon Nao 🎟️</button>
+  </section>
+
+  <!-- Coupons -->
+  <section class="page">
+    <h2>Tomar Coupon 🎟️</h2>
+    <p>Tap kore khulo. Jokhon khushi dabi korte parba, screenshot rekho.</p>
+    <div class="coupons" id="coupons"></div>
+    <button class="btn next">Cholo Akash Dekhi ✨</button>
   </section>
 
   <!-- Star sky -->
@@ -99,8 +107,28 @@
     </button>
   </section>
 
-  <!-- 8. Ending -->
+  <!-- Fake error surprise -->
   <section class="page">
+    <h2 id="loadTitle">Tomar asol gift 🎁</h2>
+    <p id="loadText" aria-live="polite"></p>
+    <div class="bar"><div id="fill"></div></div>
+    <strong id="percent">0%</strong>
+        <div id="mosaic" hidden></div>
+    <button class="btn next" id="loadNext" hidden>Ekta proshno ache 👉👈</button>
+  </section>
+
+  <!-- Question -->
+  <section class="page">
+    <h2>Sara jibon amar sathe thakba? 🥺</h2>
+    <div class="answers">
+      <button class="btn next" id="yes">Ha ❤️</button>
+      <button class="btn" id="no">Na 🙄</button>
+    </div>
+    <p id="noText" aria-live="polite"></p>
+  </section>
+
+  <!-- 8. Ending -->
+  <section class="page" id="ending">
     <div class="big-heart">💖</div>
     <h2>I Love You!</h2>
     <p id="finalText"></p>
@@ -110,6 +138,6 @@
   <button id="music" title="Music">🎵</button>
   <audio id="song" src="music.mp3" loop></audio>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=4"></script>
 </body>
 </html>
